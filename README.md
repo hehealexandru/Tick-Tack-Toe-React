@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+<h1 align="center">Tic-Tac-Toe (React)</h1>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  An interactive Tic-Tac-Toe web app built with React — modern UI, responsive layout, and clean state management.
+</p>
 
-## Available Scripts
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
 
-In the project directory, you can run:
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/hehealexandru/Tic-Tac-Toe-React?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-CC0--1.0-blue?style=for-the-badge" />
+</p>
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🧠 About the Game
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Tic-Tac-Toe (X and O)** is a classic two-player browser-based game developed using **React**.  
+The game is played on a **3×3 grid**, where players take turns placing their symbol until one player wins or the game ends in a draw.
 
-### `npm test`
+The application updates in real time and does not require page reloads.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🎮 Game Functionality
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Two-player turn-based gameplay (**X vs O**)
+- Interactive **3×3 grid**
+- Automatic detection of:
+  - winning combinations
+  - draw situations
+- Game reset functionality
+- Real-time UI updates without refreshing the page
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧩 Technologies Used
 
-### `npm run eject`
+- **React** – user interface and state management
+- **JavaScript (ES6+)** – game logic
+- **HTML5** – application structure
+- **CSS3** – styling and layout
+- **Create React App** – project scaffolding and development environment
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ React Concepts Used
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **Functional Components**
+- **State management with `useState`**
+- **Event handling** for user interactions
+- **Conditional rendering** for game status messages
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🧠 Game Logic Overview
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- The game board is represented as an **array of 9 elements**
+- After each move, the application:
+  - checks predefined **winning combinations**
+  - determines a **winner** or a **draw**
+- Once the game ends, further moves are disabled until the game is reset
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🚀 Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Requirements
+- Node.js
+- npm (comes with Node.js)
